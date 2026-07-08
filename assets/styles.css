@@ -403,9 +403,9 @@ section{padding-block:clamp(64px,8vw,128px)}
 
 /* 8) LOGO klienta w nagłówku (gdy podane --logo) */
 /* 52px domyślnie (feedback Bartka 06.07.2026: 40px ginęło, uwaga padła 3x; ~56px sprawdzone na żywym demie anna-borowiec-makeup) */
-.brand-logo{height:52px;width:auto;max-width:240px;object-fit:contain;display:block}
-.nav.is-stuck .brand-logo{height:44px}
-@media(max-width:680px){.brand-logo{height:40px}}
+.brand-logo{height:64px;width:auto;max-width:300px;object-fit:contain;display:block}
+.nav.is-stuck .brand-logo{height:52px}
+@media(max-width:680px){.brand-logo{height:46px;max-width:210px}}
 
 /* === rodzina: wellness === */
 /* ============================================================
@@ -509,6 +509,14 @@ section{padding-block:clamp(74px,10vh,124px)}   /* nieco więcej oddechu niż re
 .ryt-copy h3{font-family:var(--font-display);font-weight:500;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;margin-bottom:var(--space-3)}
 .ryt-copy p{font-size:var(--text-base);line-height:1.65;max-width:42ch}
 @media(max-width:760px){.ryt-row{grid-template-columns:1fr;gap:var(--space-5)}.ryt-row .ryt-fig{order:-1!important}}
+/* kroki TEKSTOWE (bez zdjęć) - editorialowa siatka: duży serif-numerał + krok, hairline u góry */
+.ryt-steps{margin-top:var(--space-8);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.4rem,2.6vw,2.6rem)}
+.ryt-step{padding-top:var(--space-5);border-top:1px solid var(--line)}
+.ryt-step .ryt-no{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(2.1rem,3vw,3rem);line-height:1;color:var(--accent);opacity:.5;margin-bottom:var(--space-4)}
+.ryt-step h3{font-family:var(--font-display);font-weight:500;font-size:clamp(1.2rem,1.7vw,1.55rem);letter-spacing:-.01em;margin-bottom:var(--space-3)}
+.ryt-step p{font-size:var(--text-base);line-height:1.6;color:var(--ink-soft)}
+@media(max-width:860px){.ryt-steps{grid-template-columns:1fr 1fr;gap:var(--space-6)}}
+@media(max-width:520px){.ryt-steps{grid-template-columns:1fr;gap:var(--space-6)}}
 
 /* === CENNIK WELLNESS: editorialowa LISTA zabiegów (wiersze hairline), NIE siatka gastro === */
 .cennik{max-width:60rem;margin:var(--space-8) auto 0;display:flex;flex-direction:column}
@@ -583,9 +591,12 @@ img[src$="/hero.jpg"]{object-position:67% 50%}
 [style*="hero.jpg"]{background-position:67% 50%}
 img[src$="/about.jpg"]{object-position:38% 50%}
 [style*="about.jpg"]{background-position:38% 50%}
-img[src$="/g1.jpg"]{object-position:62% 50%}
-[style*="g1.jpg"]{background-position:62% 50%}
-img[src$="/g4.jpg"]{object-position:63% 45%}
-[style*="g4.jpg"]{background-position:63% 45%}
-img[src$="/g7.jpg"]{object-position:62% 50%}
-[style*="g7.jpg"]{background-position:62% 50%}
+img[src$="/g1.jpg"]{object-position:38% 50%}
+[style*="g1.jpg"]{background-position:38% 50%}
+img[src$="/g5.jpg"]{object-position:39% 78%}
+[style*="g5.jpg"]{background-position:39% 78%}
+img[src$="/g7.jpg"]{object-position:37% 41%}
+[style*="g7.jpg"]{background-position:37% 41%}
+
+/* === auto-paleta ze zdjęć klienta (dopasowanie do estetyki socials) === */
+:root{--accent:#9B5E2E;--accent-d:#78461F;--accent-soft:rgba(155,94,46,0.10);--paper:#F9F9F8;--paper-2:#EFEEED;--paper-3:#E8E7E5;}
